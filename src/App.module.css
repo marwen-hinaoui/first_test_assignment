@@ -1,0 +1,13 @@
+.page_item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.divider {
+  height: 0.7px;
+  width: 100%;
+  background-color: #cdcdcd;
+  margin: 20px 0;
+}

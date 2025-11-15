@@ -1,0 +1,79 @@
+.wrapper {
+  display: inline-block;
+  cursor: pointer;
+  gap: 8px;
+}
+
+.wrapper input {
+  display: none;
+}
+
+.custom_checkbox {
+  width: 22px;
+  height: 22px;
+  border: 1px solid #cdcdcd;
+  border-radius: 6px;
+  position: relative;
+  transition: all 0.25s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* hover */
+.wrapper:hover .custom_checkbox::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 2px;
+  width: 6px;
+  height: 12px;
+  border: solid #e3e3e3;
+  border-width: 0 1px 1px 0;
+  transform: rotate(45deg);
+}
+.wrapper:hover .custom_checkbox {
+  border-color: #bdbdbd;
+}
+
+/* while pressing */
+.wrapper input:focus + .custom_checkbox,
+.wrapper input:active + .custom_checkbox {
+  box-shadow: 0 0 0 3px rgba(13, 111, 202, 0.1);
+}
+.wrapper:active .custom_checkbox::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 2px;
+  width: 6px;
+  height: 12px;
+  border: 1px solid #bdbdbd;
+  border-width: 0 1px 1px 0;
+
+  transform: rotate(45deg);
+}
+
+/* When checked*/
+.wrapper input:checked + .custom_checkbox {
+  background-color: var(--color-secondary);
+  border-color: var(--color-secondary);
+}
+
+/* Check icon */
+.wrapper input:checked + .custom_checkbox::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 2px;
+  width: 6px;
+  height: 12px;
+  border: solid var(--color-white);
+  border-width: 0 1px 1px 0;
+  transform: rotate(45deg);
+}
+
+.text {
+  font-size: 15px;
+  color: #333;
+}
